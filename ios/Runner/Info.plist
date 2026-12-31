@@ -28,6 +28,17 @@
 	<true/>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
+	<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>app-1-237635122465-ios-7c665d071b249b63657a60</string>
+        </array>
+    </dict>
+</array>
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>
 		<key>UISceneConfigurations</key>

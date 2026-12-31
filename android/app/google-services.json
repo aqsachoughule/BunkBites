@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237635122465",
+    "project_id": "bunkbites-fb36c",
+    "storage_bucket": "bunkbites-fb36c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237635122465:android:84998579b3fa3722657a60",
+        "android_client_info": {
+          "package_name": "com.example.bunk_bites"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFoRdB8ZrmxQycBQuPA8P2j5G9HhIreDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
